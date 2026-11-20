@@ -1,15 +1,28 @@
 import 'package:flutter/material.dart';
 
-// Placeholder (halaman sementara). Nanti diganti dengan daftar candi
-// dari data/wisata_candi.dart.
-class HomeScreen extends StatelessWidget {
+class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
+}
 
+@override
+State<HomeScreen> createState() => _HomeScreenState();
+
+class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(title: const Text('Wisata Candi')),
-      body: const Center(child: Text('Daftar candi tampil di sini')),
+      body: GridView.builder(
+        gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
+          crossAxisCount: 2,
+        ),
+        padding: const EdgeInsets.all(8),
+        itemCount: candiList.length,
+        itemBuilder: (context, index) {
+          Candi candi = candiList[index];
+          return ItemCard(candi: candi);
+        },
+      ),
     );
   }
 }
