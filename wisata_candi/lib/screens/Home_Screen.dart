@@ -4,9 +4,22 @@ import 'package:wisata_candi/data/wisata_candi.dart';
 import 'package:wisata_candi/models/candi.dart';
 import 'package:wisata_candi/screens/details_screen.dart';
 
+<<<<<<< HEAD
 class HomeScreen extends StatefulWidget {
+=======
+<<<<<<< HEAD
+class HomeScreen extends StatefulWidget {
+=======
+class HomeScreen extends StatelessWidget {
+>>>>>>> 5cdd44b1d4837c4d4b278ea0b836047fa35b7711
+>>>>>>> 6e5b9eb60056be7f1c0ce82a94b88084a849fa0c
   const HomeScreen({super.key});
+}
 
+@override
+State<HomeScreen> createState() => _HomeScreenState();
+
+class _HomeScreenState extends State<HomeScreen> {
   @override
   State<HomeScreen> createState() => _HomeScreenState();
 }
@@ -24,6 +37,18 @@ class _HomeScreenState extends State<HomeScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+<<<<<<< HEAD
+      appBar: AppBar(title: const Text('Wisata Candi')),
+      body: GridView.builder(
+        gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
+          crossAxisCount: 2,
+        ),
+        padding: const EdgeInsets.all(8),
+        itemCount: candiList.length,
+        itemBuilder: (context, index) {
+          Candi candi = candiList[index];
+          return ItemCard(candi: candi);
+=======
       appBar: AppBar(
         title: const Text(
           'Wisata Candi',
@@ -191,10 +216,18 @@ class _HomeScreenState extends State<HomeScreen> {
                     ),
                   ],
                 ),
+<<<<<<< HEAD
               );
             },
           ),
         ),
+=======
+              ],
+            ),
+          );
+>>>>>>> 5cdd44b1d4837c4d4b278ea0b836047fa35b7711
+        },
+>>>>>>> 6e5b9eb60056be7f1c0ce82a94b88084a849fa0c
       ),
     );
   }
