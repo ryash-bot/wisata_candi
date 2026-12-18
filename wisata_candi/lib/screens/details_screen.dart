@@ -27,6 +27,13 @@ class _DetailScreenState extends State<DetailScreen> {
                 // Bagian Gambar Utama + Tombol Back
                 Stack(
                   children: [
+                    //image utama
+                    Hero(
+                      tag: widget.candi.imageAsset,
+                      child: Image.asset(
+                        widget.candi.imageAsset,
+                      ),
+                    ),
                     Padding(
                       padding: const EdgeInsets.symmetric(horizontal: 8.0),
                       child: ClipRRect(

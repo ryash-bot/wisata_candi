@@ -9,6 +9,6 @@ class ItemCard extends StatelessWidget {
       child: Column(
         children: [],
       ),
-    )
+    );
   }
 }
